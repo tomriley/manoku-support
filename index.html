@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>万億 - Japanese Number Pad</title>
+<meta name="description" content="Support and contact for 万億, an iPhone app for converting between Western and Japanese number formats.">
+<style>
+  :root {
+    --bg: #0d0d0f;
+    --panel: #1a1a1e;
+    --accent: #e84f3f;
+    --accent-soft: #ff8c7a;
+    --text: #f2f2f4;
+    --muted: #8c8c93;
+    --line: rgba(255,255,255,.10);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 72px 24px 96px; }
+  header { margin-bottom: 56px; }
+  .mark {
+    font-size: 44px; font-weight: 600; letter-spacing: .04em;
+    color: var(--accent-soft); margin: 0 0 6px;
+  }
+  h1 { font-size: 22px; font-weight: 600; margin: 0 0 12px; }
+  .tagline { color: var(--muted); margin: 0; font-size: 17px; }
+  h2 {
+    font-size: 15px; text-transform: uppercase; letter-spacing: .09em;
+    color: var(--muted); font-weight: 600;
+    margin: 48px 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
+  }
+  p { margin: 0 0 16px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li { margin-bottom: 9px; }
+  a { color: var(--accent-soft); }
+  a:hover { color: var(--accent); }
+  .card {
+    background: var(--panel); border-radius: 16px; padding: 22px 24px; margin: 0 0 16px;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  code {
+    background: rgba(255,255,255,.07); border-radius: 5px;
+    padding: 2px 6px; font-size: .9em;
+  }
+  .kbd {
+    display: inline-block; background: var(--accent); color: #fff;
+    border-radius: 7px; padding: 1px 9px; font-weight: 600;
+  }
+  footer {
+    margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 14px;
+  }
+  footer a { margin-right: 18px; }
+
+  /* Screenshot gallery: side by side when there's room, swipeable when there isn't. */
+  .shots {
+    display: grid; grid-template-columns: repeat(3, 1fr);
+    gap: 18px; margin: 0 0 8px;
+  }
+  .shot { margin: 0; }
+  .shot img {
+    width: 100%; height: auto; display: block;
+    border-radius: 14px; border: 1px solid var(--line);
+    background: var(--panel);
+  }
+  .shot figcaption {
+    color: var(--muted); font-size: 13.5px; line-height: 1.45;
+    margin-top: 10px; text-align: center;
+  }
+  @media (max-width: 560px) {
+    .shots {
+      grid-template-columns: repeat(3, 74%);
+      overflow-x: auto; scroll-snap-type: x mandatory;
+      margin-inline: -24px; padding: 0 24px 8px;
+      -webkit-overflow-scrolling: touch;
+    }
+    .shot { scroll-snap-align: center; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mark">万億</div>
+    <h1>万億 - Japanese Number Pad</h1>
+    <p class="tagline">Convert between Western and Japanese numbers without counting zeros.</p>
+  </header>
+
+  <p>Japanese groups digits in fours — 万, 億, 兆 — while English groups them in threes. 万億 shows both readings at once, so you never have to do the arithmetic in your head.</p>
+
+  <div class="shots">
+    <figure class="shot">
+      <img src="img/01_units.png" alt="The app showing 478,171,700,000,000 alongside its Japanese form 478兆1717億, with the romaji reading below." width="330" height="717" loading="lazy">
+      <figcaption>Both readings, at the same time</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="img/02_currency.png" alt="2,500 US dollars converted to 39万8410 yen, with the reverse figure shown at the top right." width="330" height="717" loading="lazy">
+      <figcaption>Yen conversion, one tap away</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="img/03_menu.png" alt="The currency menu open over the keypad, listing recent currencies and a link to the full list." width="330" height="717" loading="lazy">
+      <figcaption>40+ currencies, favourites on top</figcaption>
+    </figure>
+  </div>
+
+  <h2>Using the app</h2>
+
+  <div class="card">
+    <p>Type a number, then tap <span class="kbd">万</span>, <span class="kbd">億</span> or <span class="kbd">兆</span>. Both the Western and Japanese forms update as you go.</p>
+  </div>
+
+  <ul>
+    <li>The <code>00</code> and <code>000</code> keys add zeros in bulk, the way an ATM keypad does.</li>
+    <li>A unit key greys out when it can't legally follow what you've typed — you can't build an impossible number.</li>
+    <li>Tap either result row to copy it as plain digits, with no grouping commas.</li>
+    <li>Tap the currency key to read your entry as that currency and convert it to yen. The badge at the top right always shows the reverse.</li>
+    <li>Press and hold the currency key for recent currencies, or open the full list of 40+.</li>
+    <li>If your iPhone's language is set to Japanese, the 日本語 row appears above the Western one.</li>
+  </ul>
+
+  <h2>About the exchange rates</h2>
+
+  <p>Rates are bundled inside the app and refreshed with each update, which is why currency conversion works with no signal at all. They are <strong>indicative</strong> — useful for judging the size of a number, not for a transaction. Check a live source before trading. The date of the current rates is shown at the bottom of the currency list.</p>
+
+  <h2>Privacy</h2>
+
+  <p>万億 collects nothing. There are no accounts, no analytics, and no network requests of any kind — nothing you type leaves your phone. See the <a href="privacy.html">privacy policy</a> for the full statement.</p>
+
+  <h2>Contact</h2>
+
+  <div class="card">
+    <p>Questions, bugs, or a currency you'd like added — open an issue and I'll see it:</p>
+    <p><a href="https://github.com/tomriley/manoku-support/issues">github.com/tomriley/manoku-support/issues</a></p>
+    <p style="color:var(--muted);font-size:15px;">A free GitHub account is needed to post. I read everything and reply to most reports within a few days.</p>
+  </div>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="https://github.com/tomriley/manoku-support/issues">Support</a>
+    <div style="margin-top:14px;">© 2026 Thomas Riley</div>
+  </footer>
+
+</div>
+</body>
+</html>
